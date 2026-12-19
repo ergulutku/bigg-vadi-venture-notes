@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 Applying to a technology-focused incubation program requires bridging engineering reality with clear product value. This repository documents the non-confidential framing methodology used to scope an MVP, separate short-term deliverables from R&D risks, and structure milestone-driven validation plans.
 
 ---
